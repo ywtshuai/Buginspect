@@ -1,0 +1,10 @@
+{
+  "deepseek_api_key": "sk-REPLACE_WITH_YOUR_DEEPSEEK_API_KEY",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-flash",
+  "proxy": "",
+  "https_proxy": "",
+  "http_proxy": "",
+  "conversation_max_tokens": 2048,
+  "expires_in_seconds": 3600
+}

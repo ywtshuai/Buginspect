@@ -1,0 +1,15 @@
+{
+    "bug_type": "Null Pointer Dereference",
+    "line": 24,
+    "column": 3,
+    "procedure": "",
+    "file": "npd.c",
+    "qualifier": {
+        "Cppcheck": "Possible null pointer dereference: buf"
+    },
+    "Trace": [
+        {"filename": "npd.c", "line_number": 24, "column_number": 3, "description": ""},
+        {"filename": "npd.c", "line_number": 21, "column_number": 21, "description": ""},
+        {"filename": "npd.c", "line_number": 46, "column_number": 18, "description": ""}
+    ]
+}

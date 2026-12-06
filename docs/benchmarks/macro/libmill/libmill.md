@@ -1,0 +1,49 @@
+# libmill
+
+| 序号 | 规则id | 规则描述 | 所在文件 | 行号 | 归因分析 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 129 |  |
+| 2 | NPD_COMMON_S | 空指针解引用 | chan.c | 203 |  |
+| 3 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 171 |  |
+| 4 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 91 |  |
+| 5 | NPD_COMMON_S | 空指针解引用 | chan.c | 391 |  |
+| 6 | NPD_COMMON_S | 空指针解引用 | chan.c | 117 |  |
+| 7 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 157 |  |
+| 8 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 100 |  |
+| 9 | NPD_COMMON_S | 空指针解引用 | libmill/cr.c | 139 |  |
+| 10 | NPD_COMMON_S | 空指针解引用 | chan.c | 115 |  |
+| 11 | NPD_COMMON_S | 空指针解引用 | chan.c | 117 |  |
+| 12 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 140 |  |
+| 13 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 102 |  |
+| 14 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 103 |  |
+| 15 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 167 |  |
+| 16 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 97 |  |
+| 17 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 94 |  |
+| 18 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 172 |  |
+| 19 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 131 |  |
+| 20 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 141 |  |
+| 21 | NPD_COMMON_S | 空指针解引用 | libmill/poller.c | 64 |  |
+| 22 | NPD_COMMON_S | 空指针解引用 | chan.c | 238 |  |
+| 23 | NPD_COMMON_S | 空指针解引用 | libmill/slist.c | 43 |  |
+| 24 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 155 |  |
+| 25 | NPD_COMMON_S | 空指针解引用 | libmill/cr.c | 141 |  |
+| 26 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 163 |  |
+| 27 | NPD_COMMON_S | 空指针解引用 | chan.c | 116 |  |
+| 28 | NPD_COMMON_S | 空指针解引用 | libmill/cr.c | 138 |  |
+| 29 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 128 |  |
+| 30 | NPD_COMMON_S | 空指针解引用 | libmill/cr.c | 140 |  |
+| 31 | NPD_COMMON_S | 空指针解引用 | chan.c | 108 |  |
+| 32 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 159 |  |
+| 33 | NPD_COMMON_S | 空指针解引用 | libmill/epoll.inc | 139 |  |
+| 34 | MEMORY_LEAK_S | 有效生存期后未释放内存 | libmill/dns/dns.c | 7519 |  |
+| 35 | MEMORY_LEAK_S | 有效生存期后未释放内存 | libmill/perf/chr.c | 40 |  |
+| 36 | MEMORY_LEAK_S | 有效生存期后未释放内存 | libmill/perf/c10k.c | 69 |  |
+| 37 | MEMORY_LEAK_S | 有效生存期后未释放内存 | libmill/dns/dns.c | 7577 |  |
+| 38 | MEMORY_LEAK_S | 有效生存期后未释放内存 | libmill/perf/c10k.c | 42 |  |
+| 39 | MEMORY_LEAK_S | 有效生存期后未释放内存 | libmill/perf/chs.c | 40 |  |
+| 40 | MEMORY_LEAK_S | 有效生存期后未释放内存 | chan.c | 48 |  |
+| 41 | MEMORY_LEAK_S | 有效生存期后未释放内存 | libmill/dns/dns.c | 7616 |  |
+| 42 | MEMORY_LEAK_S | 有效生存期后未释放内存 | chan.c | 49 |  |
+| 43 | USE_AFTER_FREE_S | 释放后使用 | libmill/dns/dns.c | 6351 |  |
+| 44 | USE_AFTER_FREE_S | 释放后使用 | libmill/dns/dns.c | 6350 |  |
+| 45 | USE_AFTER_FREE_S | 释放后使用 | libmill/dns/dns.c | 6352 |  |
